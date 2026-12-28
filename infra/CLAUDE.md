@@ -20,7 +20,7 @@ secret; Actions → web-deploy → Run workflow redeploys by hand). A new deploy
 (stop cards) in pages opened before it until they reload, so no merges to those folders during the
 demo, the video recording or judging either.
 
-**Server (live since 2026-11-14, see DECISIONS.md):** Hetzner CX23 at 2.31.2.199,
+**Server (deleted on 2026-12-28; it was live from 2026-11-14, see DECISIONS.md):** Hetzner CX23 at 2.31.2.199,
 `ssh deploy@2.31.2.199`, checkout `~/ariadne`. Hosts `https://api.2-31-2-199.sslip.io` (planner),
 `https://mc.2-31-2-199.sslip.io` (mission-control, `/ws`), `https://assets.2-31-2-199.sslip.io/`
 (assets); Vercel production's three `VITE_*` values point to them. First setup:

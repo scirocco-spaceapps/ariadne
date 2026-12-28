@@ -96,7 +96,10 @@ Use the `pr-ac` skill (`.claude/skills/pr-ac/SKILL.md`) to do all three. If the 
 | mission-control | 8080 | `/api/mc/*`, `/ws` |
 | web | 5173 | — |
 
-## Live services (since 2026-11-14)
+## Live services (2026-11-14 to 2026-12-28)
+
+**Shut down:** the Hetzner server was deleted on 2026-12-28, so the addresses below no longer answer
+and the `deploy` and `web-deploy` workflows stay disabled. The rest of this section is history.
 
 - **Where:** the web app is on Vercel (`https://ariadne-gilt-tau.vercel.app`). Planner,
   mission-control and the assets run on the Hetzner server, not on a laptop:
