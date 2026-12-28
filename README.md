@@ -7,19 +7,21 @@ plans a science walk, and shows at every moment whether the astronaut can still 
 safe haven. A mission console and a phone worn as a wrist cuff share one clock, so both see the
 same margin to home. Built for NASA Space Apps 2026 by team Scirocco.
 
-![The mission console on the live site: HiRISE orthoimage, the planned route through five stops, the return envelope, the seen-not-touched layer and the replanning panel](docs/img/console-live.png)
+![The mission console on the hosted site: HiRISE orthoimage, the planned route through five stops, the return envelope, the seen-not-touched layer and the replanning panel](docs/img/console-live.png)
 
-*The mission console on the live site, captured by the end-to-end test (`e2e/`) on 14 Nov 2026.*
+*The mission console on the hosted site, captured by the end-to-end test (`e2e/`) on 14 Nov 2026.*
 
-## Live demo
+## Demo
 
-- **Mission console:** https://ariadne-gilt-tau.vercel.app
-- **Wrist cuff:** press **Pair cuff** on the console and scan the QR code with a phone.
-- **DEMO replay:** https://ariadne-gilt-tau.vercel.app/?demo=1 needs no services. It replays the
-  SYNTHETIC fixtures in `contracts/fixtures/` and shows a "DEMO DATA" badge.
+- **Video:** https://youtu.be/2MyMDrwFhCY
+- **DEMO replay on your computer:** `cd web && npm install && npm run dev`, then open
+  http://localhost:5173/?demo=1 for the mission console and http://localhost:5173/cuff?demo=1 for
+  the wrist cuff. It needs no services: it replays the SYNTHETIC fixtures in `contracts/fixtures/`
+  and shows a "DEMO DATA" badge.
 
-The web app is on Vercel. Planner, mission-control and the map assets run with Docker and Caddy on
-a Hetzner Cloud server (`infra/`).
+There is no hosted version any more. From 14 November to 28 December 2026 the planner,
+mission-control and the map assets ran with Docker and Caddy on a Hetzner Cloud server (`infra/`),
+and the web app on Vercel used them.
 
 ## How it works
 
